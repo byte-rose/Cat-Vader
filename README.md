@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @Cat-Vader
+- 👋 Hi, I’m @byte-rose
 - 👀 I’m interested in ..AI development, DevOps & CloudOps
 - 🌱 I’m currently Building Edtech AI Apps with gTahidi
 - 💞️ I’m looking to collaborate on ...AI  Powered Applications, Cloud Infrastracture Deployment & Management
